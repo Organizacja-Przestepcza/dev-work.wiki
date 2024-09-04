@@ -17,7 +17,7 @@
 | senderID | ID of a user that sends the message |
 | receiverID | ID of a user that receives the message |
 | replyID | ID of the message that is being replied to |
-| message | text message content |
+| content | text message |
 | sendDate | date that the message was sent |
 | readDate | date that the message was read |
 
@@ -29,7 +29,7 @@
 | username | name of a user |
 | password | password stored as hash |
 | email | email used to create the account |
-| bio |  |
+| bio | short text about the user |
 | bookmark_list | list of post IDs that are bookmarked |
 | following_list | list of user IDs that the user is following |
 
