@@ -4,7 +4,7 @@
 ### Chat
 | Field | Description |
 |---|---|
-| name  | chat name  |
+| name  | chat name |
 | message_list | list of message IDs sent in a chat |
 | user_list | list of user IDs in a chat |
 | admin_list | list of user IDs who are admins |
@@ -14,9 +14,9 @@
 
 | Field | Description |
 |---|---|
-| senderID | ID of user that sends message |
-| receiverID | ID of user that |
-| replyID | ID of message that is being replied to |
+| senderID | ID of a user that sends the message |
+| receiverID | ID of a user that receives the message |
+| replyID | ID of the message that is being replied to |
 | message | text message content |
 | sendDate | date that the message was sent |
 | readDate | date that the message was read |
@@ -26,29 +26,20 @@
 
 | Field | Description |
 |---|---|
-| username |  |
-| password |  |
-| email |  |
+| username | name of a user |
+| password | password stored as hash |
+| email | email used to create the account |
 | bio |  |
-| bookmark_list |  |
-| following_list |  |
+| bookmark_list | list of post IDs that are bookmarked |
+| following_list | list of user IDs that the user is following |
 
 ### Post
 
 | Field | Description |
 |---|---|
-| previousID |  |
-| content ||
-| date | |
-| image_list | |
-| upvote_list | |
-| downvote_list | |
-
-### Notification
-
-| Field | Description |
-|---|---|
-| userID |  |
-| type |  |
-| sendMessanger |  |
-| message |  |
+| previousID | ID of a previous post |
+| content | text content of the post |
+| date | date that the post was posted |
+| image_list | list of image URLs |
+| upvote_list | list of user IDs that upvoted this post |
+| downvote_list | list of user IDs that downvoted this post |
