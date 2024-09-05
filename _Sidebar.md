@@ -1,1 +1,1 @@
-### 1. # [Test](https://github.com/Organizacja-Przestepcza/dev-work/wiki/Endpoints)
+### * [Test](https://github.com/Organizacja-Przestepcza/dev-work/wiki/Endpoints)
