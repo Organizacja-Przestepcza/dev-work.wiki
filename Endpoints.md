@@ -20,7 +20,7 @@ Examples:
 ### Create a new post
 `POST /posts`
 
-### Update post
+### Update a post
 
 `PUT /posts/`
 
