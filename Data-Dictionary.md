@@ -1,5 +1,5 @@
 
-![Screenshot_20240904_212235](https://github.com/user-attachments/assets/013604c2-cb2c-4781-befb-6d1c753b7f2b)
+![Screenshot_20240905_034832](https://github.com/user-attachments/assets/60a2a320-1e7f-4182-84fd-385e678ce081)
 
 ### Chat
 | Field | Description |
