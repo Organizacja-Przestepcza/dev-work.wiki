@@ -77,6 +77,10 @@ Parameters:
 * `id`
 * `name`
 
+### Create a chat
+
+`POST /chats`
+
 ### Update chat property
 
 `PATCH /chats/`
