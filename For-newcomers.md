@@ -8,17 +8,11 @@
 
 ## Branch naming rules :deciduous_tree: 
 
-**Prefix or Type**
-
-* `feature/` for solving feature tickets
-* `bugfix/` for solving bug tickets
-* `docs/` for solving documentation tickets
-
 **Including Ticket Numbers**
 
 Branches must include ticket number.
 
-> Example: `feature/12-login-page`
+> Example: `12-login-page`
 
 ## Commiting rules :right_anger_bubble: 
 
